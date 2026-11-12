@@ -2,15 +2,20 @@ import { LocationPin } from "@mui/icons-material";
 import logo from "/tupinamba-logo-horizontal.svg";
 import EmailCopy from "./EmailCopy";
 import { NavLink } from "react-router";
+import ContatoForm from "./ContatoForm";
 
 function Footer() {
   return (
     <footer className="p-4 bg-verde-claro font-crimson text-xl text-verde-escuro ">
       <div className="flex flex-col md:flex-row max-w-7xl mx-auto gap-8">
         {/* Left Column */}
-        <div className="flex flex-col gap-8">
-          <img className="h-[100px]" src={logo} alt="" />
-          <div className="flex gap-12">
+        <div className="contents md:flex md:flex-col md:gap-8">
+          <img
+            className="h-[100px] self-start order-1 md:order-none"
+            src={logo}
+            alt=""
+          />
+          <div className="flex gap-12 order-5 md:order-none">
             <ul>
               <li className="font-bold">
                 <a href="/">Início do Site</a>
@@ -35,7 +40,11 @@ function Footer() {
               {/* <li>Entidades da Umbanda</li> */}
             </ul>
           </div>
-          <div className="flex flex-col gap-2 mt-3">
+          <div className="order-4 md:order-none">
+            <h3 className="font-bold mb-2">Fale conosco</h3>
+            <ContatoForm />
+          </div>
+          <div className="flex flex-col gap-2 md:mt-3 order-2 md:order-none">
             <p className="font-medium">
               Clique no link abaixo e faça sua doação pelo nosso pix.
             </p>
@@ -48,7 +57,7 @@ function Footer() {
         </div>
 
         {/* Right Column */}
-        <div className="flex flex-col gap-4">
+        <div className="flex flex-col gap-4 order-3 md:order-none">
           <div>
             <h3 className="font-bold">Onde nos encontrar?</h3>
             <p>Rua "C", 310, Bairro Eldorado, Unaí, Minas Gerais.</p>
